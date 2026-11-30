@@ -3,7 +3,7 @@ kotlin = "2.4.21"
 kotlinx-coroutines = "1.11.0"
 kotlinx-serialization = "1.13.0"
 arrow = "2.3.0.1"
-ktor = "3.6.1"
+ktor = "3.6.2"
 clikt = "5.2.1"
 testng = "7.12.0"
 
